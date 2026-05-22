@@ -1,0 +1,3 @@
+/home/tymek/Documents/kody/raspberry_lang/build/CMakeFiles/rpb_lang_main.dir
+/home/tymek/Documents/kody/raspberry_lang/build/CMakeFiles/edit_cache.dir
+/home/tymek/Documents/kody/raspberry_lang/build/CMakeFiles/rebuild_cache.dir

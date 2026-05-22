@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/tymek/Documents/kody/raspberry_lang/build",
+  "command": "/usr/bin/cc -DARCH_64BIT -I/home/tymek/Documents/kody/raspberry_lang/src -g -o CMakeFiles/rpb_lang_main.dir/src/main.c.o -c /home/tymek/Documents/kody/raspberry_lang/src/main.c",
+  "file": "/home/tymek/Documents/kody/raspberry_lang/src/main.c",
+  "output": "CMakeFiles/rpb_lang_main.dir/src/main.c.o"
+}
+]

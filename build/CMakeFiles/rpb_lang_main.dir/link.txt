@@ -1,0 +1,1 @@
+/usr/bin/cc -g -fuse-ld=lld -Wl,--dependency-file=CMakeFiles/rpb_lang_main.dir/link.d CMakeFiles/rpb_lang_main.dir/src/main.c.o -o rpb_lang_main
